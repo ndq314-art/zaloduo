@@ -1,0 +1,22 @@
+name: ZaloDuo
+options:
+  bundleIdPrefix: com.canhan
+targets:
+  ZaloDuo:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [Sources]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Zalo Duo
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSCameraUsageDescription: Chụp ảnh để gửi
+        NSMicrophoneUsageDescription: Ghi âm để gửi
+        NSPhotoLibraryAddUsageDescription: Lưu ảnh
